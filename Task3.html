@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Table and Form</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1 id="grades-heading">Student Grades</h1>
+  <table class="grades-table">
+    <tr>
+      <th>Name</th>
+      <th>Subject</th>
+      <th>Grade</th>
+    </tr>
+    <tr>
+      <td>Amina</td><td>Math</td><td>A</td>
+    </tr>
+    <tr class="highlight-row">
+      <td>Sabina</td><td>Web Dev</td><td>B+</td>
+    </tr>
+    <tr>
+      <td>Indira</td><td>Cinema</td><td>A-</td>
+    </tr>
+    <tr>
+      <td>Ayim</td><td>Screenwriting</td><td>A-</td>
+    </tr>
+  </table>
+
+  <h2>Feedback Form</h2>
+  <form class="feedback-form">
+    <label>Name: <input type="text" name="name"></label><br>
+    <label>Email: <input type="email" name="email"></label><br>
+    <label>Role: 
+      <select name="role">
+        <option>Student</option>
+        <option>Teacher</option>
+        <option>Other</option>
+      </select>
+    </label><br>
+    <label>Do you like CSS?
+      <input type="radio" name="like" value="yes"> Yes
+      <input type="radio" name="like" value="no"> No
+    </label><br>
+    <label>Comments:<br>
+      <textarea name="comments"></textarea>
+    </label><br>
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>
